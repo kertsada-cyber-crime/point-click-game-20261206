@@ -1,0 +1,50 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0b0f1e;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+#game {
+  display: block;
+  max-width: min(1280px, 100vw);
+  max-height: calc(100vh - 44px);
+  width: auto;
+  height: auto;
+  aspect-ratio: 1280 / 720;
+  border: 1px solid #2a3352;
+  border-radius: 6px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  touch-action: none;
+  cursor: default;
+  background: #141a2e;
+}
+
+#help {
+  margin: 0;
+  color: #8b94ad;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
